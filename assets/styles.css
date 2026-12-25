@@ -111,3 +111,5 @@ li::marker { color: var(--navy); font-weight: 700; }
 .site-footer { background: var(--navy); color: #ffffff; }
 .site-footer .container { padding-top: 2rem; padding-bottom: 2rem; }
 .site-footer p { margin: 0; }
+.footer-brand { font-size: 1.3rem; font-weight: 800; }
+.site-footer p { margin: 0 0 0.4rem; }
