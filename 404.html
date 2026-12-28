@@ -11,23 +11,43 @@
 <title>ページが見つかりません | DIRI</title>
 <style>
 body{margin:0;background:#fff;color:#17233a;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic","Noto Sans JP",sans-serif;font-size:18px;line-height:1.85}
-main{max-width:48rem;margin:0 auto;padding:3rem 1.25rem}
-h1{color:#0e2a52;font-size:2rem;line-height:1.45}
+.container{max-width:48rem;margin:0 auto;padding:0 1.25rem}
+.site-header{border-bottom:3px solid #0e2a52}
+.header-inner{max-width:48rem;margin:0 auto;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem}
+.brand{color:#0e2a52;text-decoration:none;font-size:1.6rem;font-weight:800;letter-spacing:.04em}
+.brand-full{color:#3f4d63;font-size:.95rem;font-weight:600}
+main{padding:3rem 0}
+h1{margin:0 0 1.25rem;color:#0e2a52;font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.4}
 a{color:#0a4d9e;text-decoration:underline;text-underline-offset:.2em}
 a:hover{background:#edf3fa}
 a:focus-visible{outline:3px solid #b26a00;outline-offset:3px}
 li{margin-bottom:.7rem}
+.site-footer{background:#0e2a52;color:#fff}
+.site-footer .container{padding-top:2rem;padding-bottom:2rem}
+.site-footer p{margin:0 0 .4rem}
+.footer-brand{font-size:1.3rem;font-weight:800}
 </style>
 </head>
 <body>
-<main>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="https://diri-research.github.io/pr/">DIRI</a>
+<span class="brand-full">Domain Integrity Research Initiative</span>
+</div></header>
+<main><div class="container">
 <h1>ページが見つかりません</h1>
 <p>お探しのページは、移動したか、削除された可能性があります。</p>
-<p>DIRI（Domain Integrity Research Initiative）は、失効ドメインの再取得・転用によるリンク先の変化を公開情報で調査する、個人のセキュリティ研究者による独立した調査プロジェクトです（企業・団体・行政機関とは関係ありません）。DIRIのページは次の2つです。</p>
+<p>DIRI（Domain Integrity Research Initiative）は、失効ドメインの再取得・転用によるリンク先の変化を公開情報で調査する、個人のセキュリティ研究者による独立した調査プロジェクトです（企業・団体・行政機関とは関係ありません）。DIRIのページは次のとおりです。</p>
 <ul>
 <li><a href="https://diri-research.github.io/pr/">DIRI紹介ページ</a></li>
+<li><a href="https://diri-research.github.io/pr/guide/">失効ドメイン転用とリンクの安全 — 解説</a></li>
+<li><a href="https://diri-research.github.io/pr/slides/">スライド</a></li>
 <li><a href="https://diri-research.github.io/report/">失効ドメインに関する注意情報</a></li>
 </ul>
-</main>
+</div></main>
+<footer class="site-footer"><div class="container">
+<p class="footer-brand">DIRI</p>
+<p>Domain Integrity Research Initiative</p>
+<p>個人のセキュリティ研究者による独立した調査プロジェクト</p>
+</div></footer>
 </body>
 </html>
